@@ -37,6 +37,7 @@ def apply_article_template(metadata, lang="zh"):
     <meta name="keywords" content="乌龟,{category_name},养龟,{metadata['source']}">
     <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9364805564165035" crossorigin="anonymous"></script>
 </head>
 <body>
     <header class="header">

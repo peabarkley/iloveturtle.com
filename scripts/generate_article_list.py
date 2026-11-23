@@ -133,6 +133,7 @@ class ArticleListGenerator:
             color: #5a755a;
         }}
     </style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9364805564165035" crossorigin="anonymous"></script>
 </head>
 <body>
     <header class="header">

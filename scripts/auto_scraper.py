@@ -78,6 +78,7 @@ def add_schema_to_html(file_path, title, description, publish_date=None):
     <title>{title}</title>
     <meta name="description" content="{description}">
     {schema}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9364805564165035" crossorigin="anonymous"></script>
 </head>
 <body>
 {content}
